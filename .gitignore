@@ -1,0 +1,10 @@
+
+.venv/
+__pycache__/
+*.pyc
+.env
+chat.db
+tests
+poetry.Lock
+README.md
+__init__.py
